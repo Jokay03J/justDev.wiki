@@ -4,6 +4,6 @@
 ![badge release github](https://img.shields.io/github/release-date/jokay03J/justDev?style=for-the-badge)
 
 ### Contributor
-[https://github.com/Jokay03J](Jokay03J)
-[Mizari-W](https://github.com/Mizari-W)
+[jokay03J](https://github.com/Jokay03J)\
+[Mizari-W](https://github.com/Mizari-W)\
 [WEYERL](https://github.com/WEYERL)
