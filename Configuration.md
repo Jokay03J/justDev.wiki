@@ -38,7 +38,8 @@ PARENTID:id de la catégorie pour la création de ticket\
 ### mode
 MODE:PROD | DEV(mode du bot)
 
-## votre fichier devrais ressembler a sa
+## Résumer
+Votre fichier de variable d'environnement devrais ressembler à sa:
 ![env resume file](https://i.imgur.com/35dq0AW.png)
 # Remarque
 Toute les données ici sont fictive\
